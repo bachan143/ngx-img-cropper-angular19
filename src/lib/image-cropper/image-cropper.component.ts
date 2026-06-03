@@ -22,6 +22,7 @@ import { DOCUMENT } from '@angular/common';
   // tslint:disable-next-line:component-selector
   selector: 'img-cropper',
   templateUrl: './image-cropper.component.html'
+  standalone: false,
 })
 export class ImageCropperComponent
   implements AfterViewInit, OnChanges, OnDestroy {
